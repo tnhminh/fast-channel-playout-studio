@@ -59,9 +59,16 @@ Built as a **light CMS** ops console: UI for the full FAST workflow; MVP playout
 | Workflow | `/workflow` | End-to-end operational path |
 | Settings | `/settings` | Advanced FAST features, data reset |
 
+## Live demo (GitHub Pages)
+
+**https://tnhminh.github.io/fast-channel-playout-studio/**
+
+Deploy: push to `main` → GitHub Actions workflow **Deploy GitHub Pages**.
+
 ## Getting Started
 
 ```bash
+git clone https://github.com/tnhminh/fast-channel-playout-studio.git
 cd fast-channel-playout-studio
 npm install
 npm run dev
@@ -70,9 +77,11 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000).
 
 ```bash
-npm run build   # production build
-npm start       # serve production build
+# Local static export (same as Pages)
+GITHUB_PAGES=true npm run build   # writes ./out
+npx serve out
 ```
+
 
 ## Architecture
 

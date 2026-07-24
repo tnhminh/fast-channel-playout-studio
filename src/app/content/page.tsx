@@ -58,8 +58,6 @@ export default function ContentPage() {
   const addAsset = useAppStore((s) => s.addAsset);
   const deleteAsset = useAppStore((s) => s.deleteAsset);
   const importInternetSamples = useAppStore((s) => s.importInternetSamples);
-  const attachSubtitleToAsset = useAppStore((s) => s.attachSubtitleToAsset);
-  const ensureAssetSubtitles = useAppStore((s) => s.ensureAssetSubtitles);
   const selectedAssetId = useAppStore((s) => s.selectedAssetId);
   const setSelectedAssetId = useAppStore((s) => s.setSelectedAssetId);
 

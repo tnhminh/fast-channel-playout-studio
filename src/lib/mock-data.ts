@@ -12,7 +12,7 @@ import type {
   PipelineComponent,
   Manifest,
 } from './types';
-import { todayISO, generateId } from './utils';
+import { todayISO } from './utils';
 import { addSeconds, format, subMinutes, subSeconds, subHours } from 'date-fns';
 import { SAMPLE_VIDEOS, buildSampleAssets } from './mvp-samples';
 import { ensureSampleSubtitles } from './subtitles';
